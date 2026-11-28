@@ -27546,5 +27546,22 @@
     "rating": 4.6,
     "distance": "",
     "instagramHandle": ""
+  },
+  {
+    "id": 1568,
+    "name": "리본하루 카페",
+    "address": "서울특별시 동대문구 장한로27가길 37 상가동 1층 107호",
+    "district": "동대문구",
+    "lat": 37.575268,
+    "lng": 127.070489,
+    "categories": [
+      "dubai"
+    ],
+    "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
   }
 ]
