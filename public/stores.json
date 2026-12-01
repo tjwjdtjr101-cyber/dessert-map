@@ -233,7 +233,8 @@
     "categories": [
       "cake",
       "bungeoppang",
-      "goguma"
+      "goguma",
+      "dubai"
     ],
     "category": "cake",
     "status": "available",
@@ -10803,7 +10804,8 @@
     "lat": 37.503731,
     "lng": 127.029161,
     "categories": [
-      "dubai"
+      "dubai",
+      "cake"
     ],
     "category": "dubai",
     "status": "available",
@@ -27558,6 +27560,91 @@
       "dubai"
     ],
     "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1569,
+    "name": "도우레미 블랑제리",
+    "address": "서울특별시 서초구 사평대로20길 3 2층 베이커리 & 5층 카페",
+    "district": "서초구",
+    "lat": 37.499121,
+    "lng": 126.997144,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1570,
+    "name": "카페 메틀",
+    "address": "서울특별시 마포구 월드컵로3길 14 상가 103,104호",
+    "district": "마포구",
+    "lat": 37.550702,
+    "lng": 126.911952,
+    "categories": [
+      "dubai"
+    ],
+    "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1571,
+    "name": "포동푸딩 용산점",
+    "address": "서울특별시 용산구 한강대로7길 23-9 1층",
+    "district": "용산구",
+    "lat": 37.524326,
+    "lng": 126.961455,
+    "categories": [
+      "dubai"
+    ],
+    "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1572,
+    "name": "이촌브리오슈",
+    "address": "서울특별시 용산구 이촌로 182 풍원상가 이촌브리오슈",
+    "district": "용산구",
+    "lat": 37.521231,
+    "lng": 126.967385,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1573,
+    "name": "디스위크커피",
+    "address": "서울특별시 동대문구 망우로 66 지하1층",
+    "district": "동대문구",
+    "lat": 37.589503,
+    "lng": 127.060794,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
     "status": "available",
     "price": 5500,
     "rating": 4.6,
