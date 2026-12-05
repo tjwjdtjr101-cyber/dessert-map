@@ -27651,5 +27651,56 @@
     "rating": 4.6,
     "distance": "",
     "instagramHandle": ""
+  },
+  {
+    "id": 1574,
+    "name": "브로트아트 용산점",
+    "address": "서울특별시 용산구 한강대로 131",
+    "district": "용산구",
+    "lat": 37.531391,
+    "lng": 126.969645,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1575,
+    "name": "치CHI 카페",
+    "address": "서울특별시 영등포구 도림로133길 9 지하1층",
+    "district": "영등포구",
+    "lat": 37.513516,
+    "lng": 126.894491,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1576,
+    "name": "카페 스팀비",
+    "address": "서울특별시 강동구 천호대로170길 51 1층 102, 103호",
+    "district": "강동구",
+    "lat": 37.533134,
+    "lng": 127.132531,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
   }
 ]
