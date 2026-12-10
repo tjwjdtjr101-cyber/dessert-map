@@ -27702,5 +27702,56 @@
     "rating": 4.6,
     "distance": "",
     "instagramHandle": ""
+  },
+  {
+    "id": 1577,
+    "name": "피트앤브레드",
+    "address": "서울특별시 강남구 강남대로 256 대우양재디오빌 1층",
+    "district": "강남구",
+    "lat": 37.486503,
+    "lng": 127.033454,
+    "categories": [
+      "dubai"
+    ],
+    "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1578,
+    "name": "카페드씨밀레",
+    "address": "서울특별시 성동구 마장로44길 8-18 1층, 2층",
+    "district": "성동구",
+    "lat": 37.566529,
+    "lng": 127.045158,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1579,
+    "name": "베어바이트브레드",
+    "address": "서울특별시 영등포구 신길로28길 9 신길힐스테이트 상가동 143호 베어바이트브레드",
+    "district": "영등포구",
+    "lat": 37.504968,
+    "lng": 126.912015,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
   }
 ]
