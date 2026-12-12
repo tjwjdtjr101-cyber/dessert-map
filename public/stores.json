@@ -27753,5 +27753,22 @@
     "rating": 4.6,
     "distance": "",
     "instagramHandle": ""
+  },
+  {
+    "id": 1580,
+    "name": "오밀조밀 베이크샵",
+    "address": "서울특별시 송파구 동남로2길 27-16 1층 코너 103호",
+    "district": "송파구",
+    "lat": 37.486904,
+    "lng": 127.124286,
+    "categories": [
+      "dubai"
+    ],
+    "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
   }
 ]
