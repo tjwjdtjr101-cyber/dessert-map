@@ -27770,5 +27770,39 @@
     "rating": 4.6,
     "distance": "",
     "instagramHandle": ""
+  },
+  {
+    "id": 1581,
+    "name": "밸런티 송파 본점",
+    "address": "서울특별시 송파구 백제고분로40길 26",
+    "district": "송파구",
+    "lat": 37.502432,
+    "lng": 127.107242,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1582,
+    "name": "던투더스크",
+    "address": "서울특별시 강동구 성내로 85 1층",
+    "district": "강동구",
+    "lat": 37.527126,
+    "lng": 127.129342,
+    "categories": [
+      "dubai"
+    ],
+    "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
   }
 ]
