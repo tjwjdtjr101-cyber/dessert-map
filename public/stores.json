@@ -7444,7 +7444,8 @@
     "lat": 37.486366,
     "lng": 127.124735,
     "categories": [
-      "dubai"
+      "dubai",
+      "cake"
     ],
     "category": "dubai",
     "status": "available",
@@ -27800,6 +27801,23 @@
       "dubai"
     ],
     "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1583,
+    "name": "갈란트",
+    "address": "서울특별시 용산구 이태원로42길 36 2층",
+    "district": "용산구",
+    "lat": 37.536162,
+    "lng": 127.000583,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
     "status": "available",
     "price": 5500,
     "rating": 4.6,
