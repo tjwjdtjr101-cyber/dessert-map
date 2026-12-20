@@ -27840,5 +27840,22 @@
     "rating": 4.6,
     "distance": "",
     "instagramHandle": ""
+  },
+  {
+    "id": 1585,
+    "name": "루카스커피 보라매점",
+    "address": "서울특별시 영등포구 신풍로25길 6 1층",
+    "district": "영등포구",
+    "lat": 37.500512,
+    "lng": 126.919935,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
   }
 ]
