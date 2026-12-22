@@ -27857,5 +27857,22 @@
     "rating": 4.6,
     "distance": "",
     "instagramHandle": ""
+  },
+  {
+    "id": 1586,
+    "name": "쉐프조 문래본점",
+    "address": "서울특별시 영등포구 문래로 98 한영빌딩 104호, 105호, 106호",
+    "district": "영등포구",
+    "lat": 37.519276,
+    "lng": 126.892719,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
   }
 ]
