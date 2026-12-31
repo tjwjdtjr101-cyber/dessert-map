@@ -25995,7 +25995,8 @@
     "lat": 37.513217,
     "lng": 127.103728,
     "categories": [
-      "goguma"
+      "goguma",
+      "dubai"
     ],
     "category": "goguma",
     "status": "available",
@@ -27865,6 +27866,57 @@
     "district": "영등포구",
     "lat": 37.519276,
     "lng": 126.892719,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1587,
+    "name": "가든서비스 양재천점",
+    "address": "서울특별시 서초구 양재천로9길 1 1층",
+    "district": "서초구",
+    "lat": 37.47443,
+    "lng": 127.036325,
+    "categories": [
+      "cake"
+    ],
+    "category": "cake",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1588,
+    "name": "제이든 커피 로스터스",
+    "address": "서울특별시 강동구 천호대로219가길 50 1층 제이든커피",
+    "district": "강동구",
+    "lat": 37.547658,
+    "lng": 127.172471,
+    "categories": [
+      "dubai"
+    ],
+    "category": "dubai",
+    "status": "available",
+    "price": 5500,
+    "rating": 4.6,
+    "distance": "",
+    "instagramHandle": ""
+  },
+  {
+    "id": 1589,
+    "name": "디포스트 카페",
+    "address": "서울특별시 동대문구 사가정로 7",
+    "district": "동대문구",
+    "lat": 37.570608,
+    "lng": 127.049021,
     "categories": [
       "cake"
     ],
